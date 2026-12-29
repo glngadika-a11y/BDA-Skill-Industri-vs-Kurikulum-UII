@@ -1,0 +1,49 @@
+skill,count,persen,kelompok
+python,5247,36.8,Bahasa
+react,3976,27.9,Web
+aws,3509,24.6,Cloud/DevOps
+typescript,3394,23.8,Bahasa
+machine learning,3145,22.1,AI
+javascript,2953,20.7,Bahasa
+postgresql,2416,16.9,Data
+llm,2028,14.2,AI
+kubernetes,1941,13.6,Cloud/DevOps
+sql,1867,13.1,Data
+node.js,1641,11.5,Web
+java,1477,10.4,Bahasa
+gcp,1350,9.5,Cloud/DevOps
+go,1349,9.5,Bahasa
+azure,1308,9.2,Cloud/DevOps
+docker,1285,9.0,Cloud/DevOps
+ci/cd,1283,9.0,Cloud/DevOps
+terraform,1132,7.9,Cloud/DevOps
+rust,1090,7.6,Bahasa
+c++,1086,7.6,Bahasa
+ai agents,1030,7.2,AI
+linux,969,6.8,Cloud/DevOps
+c#,880,6.2,Bahasa
+ruby,865,6.1,Bahasa
+next.js,769,5.4,Web
+deep learning,702,4.9,AI
+ios,638,4.5,Mobile
+android,619,4.3,Mobile
+security,581,4.1,Security
+graphql,551,3.9,Web
+spark,541,3.8,Data
+django,530,3.7,Web
+redis,526,3.7,Data
+react native,478,3.4,Mobile
+kafka,468,3.3,Data
+mongodb,463,3.2,Data
+vue,461,3.2,Web
+snowflake,434,3.0,Data
+computer vision,421,3.0,AI
+scala,399,2.8,Bahasa
+nlp,370,2.6,AI
+kotlin,369,2.6,Bahasa
+tableau,354,2.5,Data
+angular,343,2.4,Web
+swift,324,2.3,Bahasa
+php,269,1.9,Bahasa
+rag,221,1.5,AI
+flutter,144,1.0,Mobile

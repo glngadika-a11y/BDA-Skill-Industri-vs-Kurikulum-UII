@@ -1,0 +1,7 @@
+# Data mentah: terlalu besar untuk GitHub, cara mengambilnya ada di README
+data/
+# File sementara
+__pycache__/
+output/log_analisis.txt
+.DS_Store
+~$*

@@ -1,0 +1,8 @@
+bidang,n_test,benar,n_pred,recall,precision
+Backend,140,84,116,0.6,0.72
+Mobile,64,44,48,0.69,0.92
+Data & AI,716,672,836,0.94,0.8
+DevOps & Cloud,191,147,169,0.77,0.87
+Security,74,57,60,0.77,0.95
+Full Stack,287,198,264,0.69,0.75
+Frontend,126,82,105,0.65,0.78

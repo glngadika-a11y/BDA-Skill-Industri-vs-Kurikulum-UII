@@ -1,0 +1,49 @@
+skill,kelompok,persen_lowongan,slope_per_tahun,arah,share_2023,share_2026,mata_kuliah,diajar,rekomendasi
+python,Bahasa,36.8,1.5,STABIL,30.5,34.6,"Logika Pemrograman [SIF104] (S1), Kapita Selekta Informatika Medis [SIF901] (pilihan), Sistem Pakar [SIF902] (pilihan), Komputasi Lunak [SIF903] (pilihan), Arsitektur Perangkat Lunak [SIF907] (pilihan), Pengujian Perangkat Lunak [SIF908] (pilihan), Internet of Things [SIF915] (pilihan)",True,PERTAHANKAN
+react,Web,27.9,-0.12,STABIL,32.7,32.2,,False,TAMBAH ke kurikulum
+aws,Cloud/DevOps,24.6,0.35,STABIL,19.5,20.7,,False,TAMBAH ke kurikulum
+typescript,Bahasa,23.8,2.73,NAIK,25.0,32.1,,False,TAMBAH ke kurikulum
+machine learning,AI,22.1,-0.68,STABIL,22.1,19.9,Fundamen Sains Data [SIF403] (S4),True,PERTAHANKAN
+javascript,Bahasa,20.7,0.47,STABIL,19.4,21.2,"Pengembangan Aplikasi Berbasis Web [SIF302] (S3), Pengujian Perangkat Lunak [SIF908] (pilihan), Teknologi Blockchain [SIF916] (pilihan)",True,PERTAHANKAN
+postgresql,Data,16.9,2.3,NAIK,18.2,25.0,Kapita Selekta Informatika Medis [SIF901] (pilihan),True,PERTAHANKAN
+llm,AI,14.2,4.33,NAIK,8.2,20.8,,False,TAMBAH ke kurikulum
+kubernetes,Cloud/DevOps,13.6,0.11,STABIL,12.5,12.9,,False,TAMBAH ke kurikulum
+sql,Data,13.1,0.07,STABIL,5.6,5.7,"Pengembangan Aplikasi Berbasis Web [SIF302] (S3), Pengembangan Sistem Informasi [SIF401] (S4), Kapita Selekta Informatika Medis [SIF901] (pilihan), Sistem Enterprise [SIF912] (pilihan)",True,PERTAHANKAN
+node.js,Web,11.5,0.69,STABIL,11.2,12.9,,False,TAMBAH ke kurikulum
+java,Bahasa,10.4,-0.95,TURUN,7.4,4.7,"Fundamen Pengembangan Aplikasi [SIF202] (S2), Algoritma dan Struktur Data [SIF203] (S2), Grafika dan Multimedia [SIF404] (S4), Arsitektur Perangkat Lunak [SIF907] (pilihan), Pengujian Perangkat Lunak [SIF908] (pilihan), Sistem Enterprise [SIF912] (pilihan)",True,EVALUASI (permintaan turun)
+go,Bahasa,9.5,-0.8,STABIL,10.9,8.1,,False,Pantau
+gcp,Cloud/DevOps,9.5,0.48,STABIL,6.3,7.1,,False,Pantau
+azure,Cloud/DevOps,9.2,0.3,STABIL,2.7,3.5,,False,Pantau
+docker,Cloud/DevOps,9.0,0.31,STABIL,7.2,7.9,,False,Pantau
+ci/cd,Cloud/DevOps,9.0,0.88,NAIK,4.5,7.2,,False,TAMBAH ke kurikulum
+terraform,Cloud/DevOps,7.9,0.49,STABIL,6.5,8.0,,False,Pantau
+rust,Bahasa,7.6,1.32,NAIK,7.6,11.8,,False,TAMBAH ke kurikulum
+c++,Bahasa,7.6,-0.78,STABIL,8.2,6.3,Internet of Things [SIF915] (pilihan),True,PERTAHANKAN
+ai agents,AI,7.2,7.71,NAIK,0.6,22.7,,False,TAMBAH ke kurikulum
+linux,Cloud/DevOps,6.8,0.4,STABIL,5.9,7.0,Sistem dan Jaringan Komputer [SIF301] (S3),True,PERTAHANKAN
+c#,Bahasa,6.2,-0.49,STABIL,5.1,3.3,"Pengembangan Gim [SIF504] (S5), Gim Serius [SIF905] (pilihan)",True,PERTAHANKAN
+ruby,Bahasa,6.1,-0.9,TURUN,8.6,5.5,,False,Pantau
+next.js,Web,5.4,1.57,NAIK,4.2,9.1,,False,TAMBAH ke kurikulum
+deep learning,AI,4.9,0.02,STABIL,4.3,4.1,Deep Learning [SIF910] (pilihan),True,PERTAHANKAN
+ios,Mobile,4.5,-0.61,STABIL,5.8,4.4,,False,Pantau
+android,Mobile,4.3,-0.71,STABIL,5.8,3.6,Pengembangan Aplikasi Bergerak [SIF502] (S5),True,PERTAHANKAN
+security,Security,4.1,0.41,STABIL,2.2,3.5,"Keamanan Siber dan Informasi [SIF913] (pilihan), Forensika Digital [SIF914] (pilihan)",True,PERTAHANKAN
+graphql,Web,3.9,-0.31,STABIL,5.3,4.5,,False,Pantau
+spark,Data,3.8,-0.11,STABIL,1.4,1.2,Big Data [SIF909] (pilihan),True,PERTAHANKAN
+django,Web,3.7,-1.05,TURUN,5.9,3.1,,False,Pantau
+redis,Data,3.7,-0.11,STABIL,5.1,4.8,,False,Pantau
+react native,Mobile,3.4,0.13,STABIL,4.1,4.4,,False,Pantau
+kafka,Data,3.3,-0.22,STABIL,2.8,2.0,,False,Pantau
+vue,Web,3.2,-1.01,TURUN,5.0,1.9,,False,Pantau
+mongodb,Data,3.2,-0.26,STABIL,4.0,3.1,,False,Pantau
+snowflake,Data,3.0,0.32,STABIL,1.4,2.6,,False,Pantau
+computer vision,AI,3.0,-0.22,STABIL,3.5,2.9,"Pengembangan Aplikasi Informatika Medis [SIF503] (S5), Pengolahan Citra Digital [SIF906] (pilihan)",True,PERTAHANKAN
+scala,Bahasa,2.8,0.1,STABIL,1.1,1.5,,False,Pantau
+kotlin,Bahasa,2.6,-0.23,STABIL,3.0,2.2,Pengembangan Aplikasi Bergerak [SIF502] (S5),True,PERTAHANKAN
+nlp,AI,2.6,-0.33,STABIL,2.0,1.0,Pengolahan Bahasa Alami [SIF904] (pilihan),True,PERTAHANKAN
+tableau,Data,2.5,-0.08,STABIL,0.8,,,False,Pantau
+angular,Web,2.4,-0.08,STABIL,1.3,1.1,,False,Pantau
+swift,Bahasa,2.3,-0.27,STABIL,2.9,2.1,,False,Pantau
+php,Bahasa,1.9,-0.23,STABIL,2.3,1.6,,False,Pantau
+rag,AI,1.5,1.02,NAIK,0.4,3.6,,False,TAMBAH ke kurikulum
+flutter,Mobile,1.0,-0.05,STABIL,1.2,1.4,,False,Pantau

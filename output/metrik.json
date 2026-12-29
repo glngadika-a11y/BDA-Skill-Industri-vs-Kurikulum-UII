@@ -1,0 +1,26 @@
+{
+  "total_lowongan": 14260,
+  "per_sumber": {
+    "linkedin": 3134,
+    "hackernews": 11126
+  },
+  "jumlah_skill": 48,
+  "model": {
+    "Logistic Regression": {
+      "accuracy": 0.8035,
+      "f1": 0.799,
+      "weightedPrecision": 0.8046,
+      "weightedRecall": 0.8035
+    },
+    "Naive Bayes": {
+      "accuracy": 0.699,
+      "f1": 0.7011,
+      "weightedPrecision": 0.7089,
+      "weightedRecall": 0.699
+    }
+  },
+  "periode": [
+    "2023-01",
+    "2026-12"
+  ]
+}

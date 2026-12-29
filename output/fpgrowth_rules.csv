@@ -1,0 +1,219 @@
+jika,maka,confidence,lift,support
+ios,android,0.61,13.97,0.027
+android,ios,0.63,13.97,0.027
+"gcp, aws, python",azure,0.81,8.79,0.026
+"gcp, aws",azure,0.77,8.4,0.038
+"azure, aws, python",gcp,0.73,7.72,0.026
+"azure, aws",gcp,0.69,7.24,0.038
+tableau,sql,0.82,6.28,0.02
+"kubernetes, aws, python",docker,0.55,6.12,0.02
+"azure, python",gcp,0.56,5.91,0.028
+"javascript, aws, react",node.js,0.65,5.63,0.024
+"gcp, python",azure,0.52,5.62,0.028
+"javascript, typescript, aws",node.js,0.61,5.32,0.022
+"kubernetes, aws",docker,0.47,5.24,0.031
+"javascript, typescript, react",node.js,0.58,5.04,0.034
+"javascript, aws",node.js,0.56,4.83,0.037
+"sql, aws",azure,0.44,4.75,0.021
+"kubernetes, python",docker,0.43,4.75,0.029
+gcp,azure,0.43,4.72,0.041
+azure,gcp,0.45,4.72,0.041
+"ci/cd, aws",docker,0.42,4.62,0.02
+"docker, aws, python",kubernetes,0.63,4.6,0.02
+"docker, aws",kubernetes,0.6,4.43,0.031
+"javascript, typescript",node.js,0.51,4.4,0.045
+"javascript, react",node.js,0.5,4.3,0.052
+"docker, python",kubernetes,0.58,4.25,0.029
+redis,postgresql,0.72,4.23,0.026
+docker,kubernetes,0.56,4.13,0.051
+"next.js, typescript, react",javascript,0.84,4.06,0.023
+"next.js, react",javascript,0.84,4.05,0.034
+"next.js, typescript",javascript,0.82,3.96,0.029
+next.js,javascript,0.82,3.94,0.044
+"azure, gcp, python",aws,0.95,3.87,0.026
+"deep learning, python",machine learning,0.85,3.86,0.03
+"postgresql, javascript",node.js,0.44,3.81,0.025
+"azure, gcp",aws,0.94,3.81,0.038
+"node.js, aws, react",javascript,0.79,3.79,0.024
+"node.js, typescript, aws",javascript,0.78,3.76,0.022
+"node.js, aws",javascript,0.76,3.65,0.037
+"terraform, python",kubernetes,0.5,3.64,0.022
+"terraform, aws",kubernetes,0.49,3.63,0.026
+deep learning,machine learning,0.8,3.62,0.039
+nlp,machine learning,0.79,3.6,0.021
+react native,react,1.0,3.59,0.034
+terraform,kubernetes,0.49,3.58,0.039
+"node.js, typescript, react",javascript,0.73,3.52,0.034
+"ci/cd, aws",kubernetes,0.47,3.48,0.023
+"node.js, react",javascript,0.71,3.41,0.052
+"node.js, typescript",javascript,0.71,3.4,0.045
+"azure, python",sql,0.44,3.39,0.022
+"node.js, postgresql",javascript,0.7,3.37,0.025
+vue,javascript,0.69,3.33,0.022
+node.js,javascript,0.68,3.28,0.078
+"gcp, python",kubernetes,0.44,3.25,0.024
+"node.js, python",javascript,0.67,3.24,0.026
+"azure, kubernetes",aws,0.74,2.99,0.02
+"azure, python",aws,0.73,2.96,0.036
+"typescript, aws, react",postgresql,0.5,2.96,0.026
+"docker, javascript",aws,0.73,2.95,0.022
+"llm, react",typescript,0.7,2.93,0.025
+"next.js, javascript, react",typescript,0.68,2.87,0.023
+"next.js, javascript, typescript",react,0.8,2.86,0.023
+"next.js, react",typescript,0.68,2.86,0.027
+"terraform, python",aws,0.7,2.85,0.031
+"node.js, postgresql",typescript,0.68,2.85,0.024
+"docker, kubernetes, python",aws,0.69,2.8,0.02
+"next.js, typescript",react,0.78,2.79,0.027
+"next.js, javascript",typescript,0.66,2.76,0.029
+"postgresql, javascript, react",typescript,0.66,2.76,0.023
+"next.js, javascript",react,0.77,2.75,0.034
+next.js,typescript,0.65,2.74,0.035
+"terraform, kubernetes",aws,0.67,2.73,0.026
+"postgresql, aws, react",typescript,0.65,2.73,0.026
+"ci/cd, kubernetes",aws,0.67,2.73,0.023
+"node.js, javascript, react",typescript,0.64,2.71,0.034
+"node.js, postgresql",react,0.75,2.71,0.027
+"node.js, aws, react",typescript,0.65,2.71,0.02
+terraform,aws,0.66,2.69,0.053
+"postgresql, typescript, aws",react,0.75,2.68,0.026
+next.js,react,0.75,2.68,0.04
+"node.js, javascript, typescript",react,0.75,2.68,0.034
+"postgresql, react",typescript,0.64,2.67,0.057
+"ci/cd, docker",aws,0.65,2.66,0.02
+"kubernetes, javascript",aws,0.65,2.65,0.022
+"aws, react",postgresql,0.45,2.63,0.039
+"node.js, react",typescript,0.63,2.63,0.046
+"typescript, aws",postgresql,0.44,2.62,0.034
+"javascript, aws, react",typescript,0.62,2.61,0.023
+"node.js, typescript",react,0.72,2.6,0.046
+"docker, python",aws,0.64,2.59,0.032
+"node.js, typescript, aws",react,0.72,2.58,0.02
+"llm, typescript",react,0.71,2.55,0.025
+"postgresql, react, python",typescript,0.61,2.55,0.021
+"postgresql, typescript",react,0.71,2.54,0.057
+next.js,postgresql,0.43,2.53,0.023
+"postgresql, javascript, typescript",react,0.7,2.51,0.023
+graphql,react,0.7,2.51,0.027
+"docker, kubernetes",aws,0.62,2.51,0.031
+"node.js, javascript, aws",typescript,0.59,2.49,0.022
+azure,aws,0.61,2.48,0.056
+"postgresql, javascript",typescript,0.59,2.47,0.033
+"gcp, python",aws,0.61,2.47,0.033
+"kubernetes, react",typescript,0.59,2.46,0.028
+"react, python",typescript,0.58,2.44,0.061
+"aws, react",typescript,0.58,2.43,0.051
+"node.js, javascript",typescript,0.58,2.42,0.045
+"node.js, aws",typescript,0.57,2.41,0.028
+"azure, sql",aws,0.59,2.41,0.021
+"llm, python",machine learning,0.53,2.4,0.029
+"node.js, javascript",react,0.67,2.4,0.052
+"aws, react, python",typescript,0.57,2.38,0.022
+"sql, machine learning",python,0.87,2.38,0.026
+graphql,typescript,0.57,2.38,0.022
+"node.js, javascript, aws",react,0.66,2.38,0.024
+"machine learning, react",typescript,0.57,2.38,0.021
+"javascript, typescript, aws",react,0.66,2.36,0.023
+"typescript, aws",react,0.66,2.36,0.051
+docker,aws,0.58,2.34,0.052
+"javascript, typescript",react,0.65,2.34,0.058
+node.js,typescript,0.56,2.34,0.064
+"postgresql, typescript, python",react,0.65,2.33,0.021
+"javascript, react",typescript,0.55,2.31,0.058
+"ci/cd, python",aws,0.57,2.31,0.024
+node.js,react,0.64,2.31,0.074
+"kubernetes, typescript",react,0.64,2.3,0.028
+typescript,react,0.64,2.3,0.153
+react,typescript,0.55,2.3,0.153
+"node.js, aws",react,0.64,2.29,0.031
+"typescript, aws, python",react,0.63,2.26,0.022
+django,python,0.83,2.25,0.031
+"javascript, aws",typescript,0.54,2.25,0.035
+"typescript, python",react,0.62,2.24,0.061
+"postgresql, javascript",react,0.63,2.24,0.035
+"typescript, aws",javascript,0.46,2.22,0.035
+"machine learning, aws",python,0.81,2.21,0.037
+"typescript, aws, react",javascript,0.46,2.21,0.023
+scala,python,0.81,2.2,0.023
+ci/cd,aws,0.54,2.19,0.048
+"c++, javascript",python,0.8,2.18,0.021
+"kubernetes, python",aws,0.53,2.17,0.036
+django,react,0.61,2.17,0.023
+"node.js, python",react,0.6,2.17,0.023
+gcp,aws,0.53,2.14,0.05
+"machine learning, typescript",react,0.6,2.14,0.021
+"postgresql, aws",typescript,0.51,2.13,0.034
+"c++, python",javascript,0.44,2.13,0.021
+"postgresql, aws",react,0.58,2.09,0.039
+"deep learning, machine learning",python,0.76,2.07,0.03
+"aws, react",javascript,0.43,2.06,0.038
+spark,python,0.75,2.05,0.029
+"javascript, aws",react,0.57,2.04,0.038
+"machine learning, typescript",python,0.75,2.04,0.026
+"kubernetes, typescript",aws,0.5,2.03,0.022
+"docker, aws",javascript,0.42,2.02,0.022
+postgresql,typescript,0.47,1.99,0.08
+"postgresql, typescript",javascript,0.41,1.99,0.033
+kubernetes,aws,0.49,1.98,0.066
+"machine learning, react",python,0.73,1.97,0.026
+"node.js, javascript, typescript",aws,0.48,1.96,0.022
+"postgresql, typescript, react",javascript,0.41,1.96,0.023
+"sql, aws",python,0.72,1.95,0.035
+deep learning,python,0.71,1.94,0.035
+"node.js, javascript",aws,0.47,1.91,0.037
+"sql, javascript",python,0.7,1.91,0.028
+llm,machine learning,0.42,1.9,0.06
+"postgresql, python",aws,0.47,1.9,0.034
+"node.js, javascript, react",aws,0.47,1.9,0.024
+"postgresql, javascript",aws,0.47,1.89,0.026
+postgresql,react,0.53,1.89,0.089
+"postgresql, python",typescript,0.45,1.89,0.033
+"java, python",aws,0.46,1.88,0.025
+"kubernetes, react",aws,0.46,1.87,0.022
+"azure, gcp, aws",python,0.68,1.85,0.026
+javascript,react,0.51,1.83,0.106
+"postgresql, typescript, react",aws,0.45,1.83,0.026
+"azure, gcp",python,0.67,1.83,0.028
+javascript,typescript,0.43,1.81,0.089
+"postgresql, react",aws,0.44,1.79,0.039
+"gcp, aws",python,0.65,1.77,0.033
+"node.js, typescript",aws,0.44,1.77,0.028
+"node.js, typescript, react",aws,0.43,1.76,0.02
+sql,python,0.65,1.76,0.085
+"gcp, kubernetes",python,0.65,1.76,0.024
+"docker, kubernetes, aws",python,0.64,1.75,0.02
+"postgresql, typescript",aws,0.43,1.74,0.034
+"azure, aws",python,0.64,1.74,0.036
+"java, aws",python,0.64,1.73,0.025
+"postgresql, python",react,0.48,1.72,0.035
+node.js,aws,0.42,1.72,0.049
+"node.js, react",aws,0.42,1.7,0.031
+"docker, aws",python,0.62,1.68,0.032
+"azure, sql",python,0.62,1.68,0.022
+"sql, python",aws,0.41,1.66,0.035
+c++,python,0.61,1.66,0.046
+"javascript, typescript, react",aws,0.4,1.63,0.023
+"terraform, aws",python,0.59,1.61,0.031
+ruby,react,0.44,1.57,0.027
+"docker, kubernetes",python,0.58,1.57,0.029
+"terraform, kubernetes",python,0.57,1.54,0.022
+gcp,python,0.57,1.54,0.054
+docker,python,0.56,1.52,0.05
+terraform,python,0.56,1.51,0.044
+linux,python,0.55,1.5,0.038
+"kubernetes, aws",python,0.55,1.5,0.036
+azure,python,0.54,1.46,0.049
+java,python,0.53,1.43,0.054
+"kubernetes, typescript",python,0.51,1.38,0.022
+aws,python,0.5,1.37,0.124
+"postgresql, aws",python,0.5,1.37,0.034
+kubernetes,python,0.5,1.36,0.068
+"ci/cd, aws",python,0.5,1.35,0.024
+machine learning,python,0.5,1.35,0.109
+go,python,0.49,1.33,0.046
+"llm, machine learning",python,0.49,1.33,0.029
+"kubernetes, react",python,0.48,1.31,0.023
+"javascript, aws",python,0.47,1.29,0.031
+ci/cd,python,0.47,1.28,0.042
+"typescript, aws",python,0.46,1.25,0.036
+"aws, react",python,0.45,1.22,0.04
