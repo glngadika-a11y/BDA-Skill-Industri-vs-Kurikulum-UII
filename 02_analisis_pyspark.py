@@ -85,10 +85,12 @@ hn_df = df.where(F.col("sumber") == "hackernews")
 bln_total = hn_df.groupBy("bulan").agg(F.count("*").alias("n_bulan"))
 bulan_idx = (bln_total.select("bulan").distinct()
              .withColumn("t", F.dense_rank().over(Window.orderBy("bulan")) - 1))
-tren = (skill_long.where(F.col("sumber") == "hackernews").groupBy("bulan", "skill").count()
-        .join(bln_total, "bulan").join(bulan_idx, "bulan")
+hn_skill = skill_long.where(F.col("sumber") == "hackernews").groupBy("bulan", "skill").count()
+# semua pasangan bulan x skill, supaya bulan tanpa lowongan dihitung 0%, bukan dilewati
+tren = (bln_total.join(bulan_idx, "bulan").crossJoin(hn_skill.select("skill").distinct())
+        .join(hn_skill, ["bulan", "skill"], "left").fillna(0, subset=["count"])
         .withColumn("share", F.col("count") / F.col("n_bulan") * 100))
-simpan(tren.orderBy("bulan", "skill"), "tren_bulanan")
+simpan(tren.select("bulan", "skill", "count", "n_bulan", "t", "share").orderBy("bulan", "skill"), "tren_bulanan")
 
 # regresi linear OLS per skill: share = a + b*t   (b = kemiringan per bulan)
 slope = (tren.groupBy("skill").agg(

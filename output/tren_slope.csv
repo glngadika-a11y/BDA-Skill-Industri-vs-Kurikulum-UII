@@ -1,12 +1,12 @@
 skill,share_2023,share_2026,r2,slope_per_tahun,arah
-ai agents,0.6,22.7,0.89,7.71,NAIK
+ai agents,0.5,22.7,0.89,7.7,NAIK
 llm,8.2,20.8,0.75,4.33,NAIK
 typescript,25.0,32.1,0.51,2.73,NAIK
 postgresql,18.2,25.0,0.49,2.3,NAIK
 next.js,4.2,9.1,0.62,1.57,NAIK
 python,30.5,34.6,0.26,1.5,STABIL
 rust,7.6,11.8,0.44,1.32,NAIK
-rag,0.4,3.6,0.5,1.02,NAIK
+rag,0.1,3.6,0.67,1.06,NAIK
 ci/cd,4.5,7.2,0.32,0.88,NAIK
 node.js,11.2,12.9,0.19,0.69,STABIL
 terraform,6.5,8.0,0.16,0.49,STABIL
@@ -15,28 +15,28 @@ javascript,19.4,21.2,0.06,0.47,STABIL
 security,2.2,3.5,0.16,0.41,STABIL
 linux,5.9,7.0,0.08,0.4,STABIL
 aws,19.5,20.7,0.02,0.35,STABIL
-snowflake,1.4,2.6,0.16,0.32,STABIL
 docker,7.2,7.9,0.04,0.31,STABIL
+snowflake,1.4,2.6,0.13,0.3,STABIL
 azure,2.7,3.5,0.12,0.3,STABIL
 react native,4.1,4.4,0.01,0.13,STABIL
+scala,1.0,1.5,0.04,0.11,STABIL
 kubernetes,12.5,12.9,0.0,0.11,STABIL
-scala,1.1,1.5,0.05,0.1,STABIL
 sql,5.6,5.7,0.0,0.07,STABIL
 deep learning,4.3,4.1,0.0,0.02,STABIL
-flutter,1.2,1.4,0.01,-0.05,STABIL
-angular,1.3,1.1,0.02,-0.08,STABIL
-tableau,0.8,,0.03,-0.08,STABIL
-spark,1.4,1.2,0.03,-0.11,STABIL
 redis,5.1,4.8,0.01,-0.11,STABIL
+angular,1.3,1.0,0.04,-0.12,STABIL
 react,32.7,32.2,0.0,-0.12,STABIL
+flutter,1.2,0.9,0.09,-0.17,STABIL
+spark,1.3,0.9,0.07,-0.19,STABIL
+tableau,0.6,0.0,0.24,-0.19,STABIL
 computer vision,3.5,2.9,0.08,-0.22,STABIL
-kafka,2.8,2.0,0.06,-0.22,STABIL
-php,2.3,1.6,0.15,-0.23,STABIL
 kotlin,3.0,2.2,0.07,-0.23,STABIL
+php,2.3,1.6,0.16,-0.25,STABIL
+kafka,2.8,1.8,0.08,-0.25,STABIL
 mongodb,4.0,3.1,0.07,-0.26,STABIL
 swift,2.9,2.1,0.07,-0.27,STABIL
 graphql,5.3,4.5,0.08,-0.31,STABIL
-nlp,2.0,1.0,0.26,-0.33,STABIL
+nlp,2.0,0.8,0.32,-0.37,TURUN
 c#,5.1,3.3,0.2,-0.49,STABIL
 ios,5.8,4.4,0.22,-0.61,STABIL
 machine learning,22.1,19.9,0.12,-0.68,STABIL
@@ -45,5 +45,5 @@ c++,8.2,6.3,0.27,-0.78,STABIL
 go,10.9,8.1,0.24,-0.8,STABIL
 ruby,8.6,5.5,0.34,-0.9,TURUN
 java,7.4,4.7,0.39,-0.95,TURUN
-vue,5.0,1.9,0.54,-1.01,TURUN
 django,5.9,3.1,0.55,-1.05,TURUN
+vue,5.0,1.6,0.59,-1.11,TURUN
